@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindCare | AI Learning & Wellness Companion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Dark mode toggle -->
+<input type="checkbox" id="darkToggle">
+<label for="darkToggle" class="dark-btn"><i class="fa-solid fa-moon"></i></label>
+
+<header>
+  <h1><i class="fa-solid fa-brain"></i> MindCare</h1>
+  <nav>
+    <ul>
+      <li data-section="dashboard">Dashboard</li>
+      <li data-section="wellness">Wellness</li>
+      <li data-section="learning">Learning</li>
+      <li data-section="community">Community</li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Dynamic content area -->
+<main id="main-content">
+  <section class="hero">
+    <h2>Study Smarter. Stay Healthier.</h2>
+    <p>Your AI-powered companion for learning & wellness.</p>
+    <button id="getStartedBtn">🚀 Get Started</button>
+  </section>
+
+  <section class="container" id="dashboard">
+    <div class="card">
+      <h3><i class="fa-solid fa-heart-pulse"></i> Mood & Health Tracking</h3>
+      <p>Mood: 😊 Happy<br>Sleep: 7 hrs<br>Hydration: 6 glasses</p>
+      <div class="progress-bar"><div class="progress"></div></div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-book-open"></i> Personalized Learning</h3>
+      <p>Today’s Suggestion: <b>30 min revision</b> of Data Structures</p>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-robot"></i> AI Study Buddy</h3>
+      <div class="chat-box">
+        <div class="chat-msg bot">Hi! Need help with Algorithms?</div>
+        <div class="chat-msg user">Yes, explain Sorting.</div>
+        <div class="chat-msg bot">Sorting is arranging elements in order...</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-bell"></i> Focus & Break Reminders</h3>
+      <p>🔔 Time for a 5-min stretch break!</p>
+      <p>💧 Drink some water.</p>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-trophy"></i> Gamified Progress</h3>
+      <span class="badge">Stress-Free Learner</span>
+      <span class="badge">Hydrated Hero</span>
+      <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+      <p>Level: 3 | XP: 1200</p>
+    </div>
+  </section>
+
+  <section class="container hidden" id="wellness">
+    <div class="card">
+      <h3><i class="fa-solid fa-spa"></i> Mindfulness & Relaxation</h3>
+      <p>Try 10 minutes of meditation or deep breathing to reduce stress.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fa-solid fa-water"></i> Hydration Goal</h3>
+      <p>💧 You've had 6/8 glasses of water today. Keep going!</p>
+    </div>
+  </section>
+
+  <section class="container hidden" id="learning">
+    <div class="card">
+      <h3><i class="fa-solid fa-book"></i> Learning Progress</h3>
+      <p>You’ve completed 3/5 modules today. Next: <b>Sorting Algorithms</b>.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fa-solid fa-brain"></i> AI Quiz Challenge</h3>
+      <p>Test your knowledge with daily AI-generated quizzes!</p>
+    </div>
+  </section>
+
+  <section class="container hidden" id="community">
+    <div class="card">
+      <h3><i class="fa-solid fa-users"></i> Community Support</h3>
+      <ul class="leaderboard">
+        <li><img src="https://randomuser.me/api/portraits/women/44.jpg"> Aditi - 1200 XP</li>
+        <li><img src="https://randomuser.me/api/portraits/men/45.jpg"> Raj - 1100 XP</li>
+        <li><img src="https://randomuser.me/api/portraits/women/46.jpg"> Sara - 950 XP</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 MindCare | Designed for smarter learning & wellness</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
